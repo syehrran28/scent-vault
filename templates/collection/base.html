@@ -1,0 +1,98 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        {% block title %}SCENT VAULT{% endblock %}
+    </title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- Brand Logo -->
+            <div class="sidebar-logo">
+                <h1>SCENT<br>VAULT<span>.</span></h1>
+                <p>PERSONAL FRAGRANCE COLLECTION</p>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="sidebar-navigation">
+
+                <p class="nav-heading">MAIN MENU</p>
+
+                <a href="/" class="nav-link active">
+                    <span class="nav-icon">▦</span>
+                    <span>Collection</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">♡</span>
+                    <span>Wishlist</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">◇</span>
+                    <span>Categories</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">▥</span>
+                    <span>Analytics</span>
+                </a>
+
+            </nav>
+
+            <!-- Sidebar Footer -->
+            <div class="sidebar-footer">
+                <p>SCENT VAULT © 2026</p>
+                <span>YOUR PERSONAL ARCHIVE</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN WEBSITE AREA -->
+        <div class="main-area">
+
+            <!-- Top Header -->
+            <header class="topbar">
+
+                <p>PERSONAL FRAGRANCE ARCHIVE</p>
+
+                <span>EST. 2026</span>
+
+            </header>
+
+
+            <!-- Page Content -->
+            <main class="main-content">
+
+                {% block content %}
+                {% endblock %}
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <!-- Main JavaScript -->
+    <script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>

@@ -1,0 +1,836 @@
+
+/* =================================
+   SCENT VAULT - GLOBAL STYLING
+================================= */
+
+:root {
+    --espresso: #29211D;
+    --mocha: #3B3029;
+    --cream: #F3EDE3;
+    --beige: #E5D8C6;
+    --gold: #B49A78;
+    --taupe: #76685C;
+    --white: #FFFFFF;
+}
+
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--espresso);
+    font-family: Georgia, 'Times New Roman', serif;
+    min-height: 100vh;
+}
+
+/* Main Container */
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 65px;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0;
+    border-bottom: 1px solid var(--beige);
+}
+
+.logo h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.logo h1 span {
+    color: var(--gold);
+}
+
+.logo p {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--taupe);
+    margin-top: 7px;
+}
+
+.header-info {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--taupe);
+}
+
+/* Main Content */
+
+.main-content {
+    min-height: 75vh;
+    padding: 55px 0;
+}
+
+/* Footer */
+
+.footer {
+    border-top: 1px solid var(--beige);
+    padding: 25px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: var(--taupe);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 22px;
+    }
+
+    .header {
+        padding: 25px 0;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+    .main-content {
+        padding: 35px 0;
+    }
+}
+
+
+/* COLLECTION HEADING */
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-label {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.collection-heading h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.collection-heading h2 span {
+    color: var(--gold);
+}
+
+.section-description {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: var(--taupe);
+}
+
+.add-button {
+    background: var(--espresso);
+    color: var(--cream);
+    border: none;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+
+/* =================================
+   STATISTICS CARDS
+================================= */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 55px;
+}
+
+.stat-card {
+    background-color: var(--beige);
+    padding: 25px;
+    border-radius: 6px;
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(41, 33, 29, 0.08);
+}
+
+.stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.stat-icon {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    color: var(--taupe);
+}
+
+.stat-number {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--taupe);
+}
+
+.stat-card h3 {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--espresso);
+    margin-bottom: 8px;
+}
+
+.stat-card small {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: var(--taupe);
+}
+
+
+/* INVENTORY SECTION */
+
+.inventory-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.inventory-heading h3 {
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.inventory-heading p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--taupe);
+}
+
+
+/* PERFUME GRID */
+
+.perfume-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.perfume-card {
+    background-color: var(--white);
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.perfume-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(41, 33, 29, 0.10);
+}
+
+
+/* PERFUME IMAGE CONTAINER */
+
+.perfume-image {
+    height: 190px;
+    background-color: #E5D8C6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px;
+    overflow: hidden;
+}
+
+/* PERFUME IMAGE */
+
+.perfume-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 0.35s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+
+.perfume-card:hover .perfume-image img {
+    transform: scale(1.06);
+}
+
+
+/* CARD INFORMATION */
+
+.perfume-info {
+    padding: 14px;
+}
+
+.perfume-brand {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--gold);
+    margin-bottom: 7px;
+}
+
+.perfume-info h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.perfume-size {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: var(--taupe);
+}
+
+.perfume-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 1px solid var(--beige);
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: var(--taupe);
+}
+
+.perfume-price {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* RESPONSIVE GRID */
+
+@media (max-width: 1100px) {
+    .perfume-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 800px) {
+    .perfume-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .perfume-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =================================
+   INVENTORY TOOLBAR
+================================= */
+
+.inventory-section {
+    margin-top: 55px;
+}
+
+.inventory-heading {
+    margin-bottom: 22px;
+}
+
+.inventory-heading h3 {
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.inventory-heading p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--taupe);
+}
+
+/* Toolbar layout */
+
+.inventory-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Search container */
+
+.search-box {
+    flex: 1;
+    min-width: 180px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    height: 42px;
+    padding: 0 14px;
+
+    border: 1px solid var(--beige);
+    border-radius: 6px;
+    background-color: var(--white);
+}
+
+.search-box span {
+    font-size: 20px;
+    color: var(--taupe);
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--espresso);
+}
+
+/* Dropdown controls */
+
+.inventory-toolbar select {
+    height: 42px;
+    padding: 0 30px 0 12px;
+
+    border: 1px solid var(--beige);
+    border-radius: 6px;
+
+    background-color: var(--white);
+    color: var(--espresso);
+
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+/* Hover effect */
+
+.inventory-toolbar select:hover,
+.search-box:hover {
+    border-color: var(--gold);
+}
+
+/* Responsive toolbar */
+
+@media (max-width: 1100px) {
+    .inventory-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .inventory-toolbar select {
+        flex: 1;
+        min-width: 130px;
+    }
+}
+
+
+
+/* =================================
+   SCENT VAULT - MAIN LAYOUT
+================================= */
+
+/* Colour variables */
+:root {
+    --espresso: #29211D;
+    --dark-brown: #38281F;
+    --cream: #F3EDE3;
+    --beige: #E5D8C6;
+    --gold: #B49A78;
+    --taupe: #76685C;
+    --white: #FFFFFF;
+}
+
+/* Reset browser default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main website layout */
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--cream);
+}
+
+/* =================================
+   LEFT SIDEBAR
+================================= */
+
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background-color: var(--espresso);
+    color: var(--cream);
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 35px 22px;
+}
+
+/* Logo */
+.sidebar-logo h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    line-height: 1.1;
+}
+
+.sidebar-logo h1 span {
+    color: var(--gold);
+}
+
+.sidebar-logo p {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+/* Navigation */
+.sidebar-navigation {
+    margin-top: 65px;
+}
+
+.nav-heading {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 15px;
+    margin-bottom: 8px;
+
+    color: var(--cream);
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+
+    border-radius: 6px;
+    transition: background-color 0.25s ease;
+}
+
+.nav-icon {
+    font-size: 19px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #514137;
+}
+
+/* Sidebar footer */
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 25px;
+    border-top: 1px solid #514137;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--gold);
+    line-height: 2;
+}
+
+/* =================================
+   MAIN CONTENT AREA
+================================= */
+
+.main-area {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Top header */
+.topbar {
+    height: 75px;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid var(--beige);
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--taupe);
+}
+
+/* Main page content */
+.main-content {
+    padding: 40px;
+}
+
+
+
+/* =================================
+   PERFUME DETAILS PANEL
+================================= */
+
+.panel-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(41, 33, 29, 0.45);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.3s ease;
+    z-index: 100;
+}
+
+.details-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    width: 450px;
+    max-width: 100%;
+    height: 100vh;
+
+    background: var(--cream);
+    padding: 35px;
+
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+
+    z-index: 101;
+    overflow-y: auto;
+}
+
+.details-panel.active {
+    transform: translateX(0);
+}
+
+.panel-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--beige);
+}
+
+.panel-header h3 {
+    font-size: 22px;
+}
+
+.close-panel {
+    border: none;
+    background: transparent;
+
+    font-size: 30px;
+    cursor: pointer;
+    color: var(--espresso);
+}
+
+.panel-content {
+    padding-top: 30px;
+}
+
+.panel-image {
+    height: 230px;
+    background: var(--beige);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+
+.panel-image img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.panel-content h2 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.panel-information {
+    margin-top: 30px;
+    border-top: 1px solid var(--beige);
+}
+
+.panel-information div {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 16px 0;
+    border-bottom: 1px solid var(--beige);
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.panel-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.panel-actions button {
+    padding: 14px;
+    cursor: pointer;
+}
+
+.edit-button {
+    background: var(--espresso);
+    color: var(--cream);
+    border: none;
+}
+
+.delete-button {
+    background: transparent;
+    border: 1px solid var(--beige);
+    color: var(--espresso);
+}
+
+
+
+/* =================================
+   ADD PERFUME FORM
+================================= */
+
+#addPerfumeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#addPerfumeForm label {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--taupe);
+    margin-top: 8px;
+}
+
+#addPerfumeForm input,
+#addPerfumeForm select {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+
+    border: 1px solid var(--beige);
+    border-radius: 5px;
+
+    background-color: var(--white);
+    color: var(--espresso);
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+#addPerfumeForm input:focus,
+#addPerfumeForm select:focus {
+    border-color: var(--gold);
+}
+
+#addPerfumeForm input[type="file"] {
+    padding: 10px;
+    height: auto;
+}
+
+#addPerfumeForm button {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* IMAGE PREVIEW */
+
+.image-preview {
+    width: 100%;
+    height: 180px;
+    margin-top: 10px;
+
+    background-color: var(--beige);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.image-preview img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: none;
+}

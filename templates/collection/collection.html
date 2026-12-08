@@ -1,0 +1,403 @@
+
+{% extends 'collection/base.html' %}
+{% load static %}
+
+{% block title %}
+My Collection | SCENT VAULT
+{% endblock %}
+
+{% block content %}
+
+<!-- Page Introduction -->
+<section class="collection-heading">
+
+    <div>
+        <p class="section-label">YOUR FRAGRANCE ARCHIVE</p>
+        <h2>My Collection<span>.</span></h2>
+        <p class="section-description">
+            A personal archive of every fragrance I own.
+        </p>
+    </div>
+
+    <button class="add-button">
+        + Add Perfume
+    </button>
+
+</section>
+
+
+
+<!-- COLLECTION STATISTICS -->
+
+<section class="statistics">
+
+    <!-- Total Perfumes -->
+    <div class="stat-card">
+
+        <div class="stat-top">
+            <span class="stat-icon">◇</span>
+            <span class="stat-number">01</span>
+        </div>
+
+        <h3>04</h3>
+        <p>Total Perfumes</p>
+        <small>Unique fragrances in your collection</small>
+
+    </div>
+
+
+    <!-- Total Bottles -->
+    <div class="stat-card">
+
+        <div class="stat-top">
+            <span class="stat-icon">▣</span>
+            <span class="stat-number">02</span>
+        </div>
+
+        <h3>06</h3>
+        <p>Total Bottles</p>
+        <small>Individual bottles owned</small>
+
+    </div>
+
+
+    <!-- Total Amount Spent -->
+    <div class="stat-card">
+
+        <div class="stat-top">
+            <span class="stat-icon">RM</span>
+            <span class="stat-number">03</span>
+        </div>
+
+        <h3>2,000</h3>
+        <p>Total Amount Spent</p>
+        <small>Total purchase expenditure</small>
+
+    </div>
+
+</section>
+
+
+<!-- INVENTORY TOOLBAR -->
+
+<section class="inventory-section">
+
+    <div class="inventory-heading">
+        <div>
+            <h3>Your Perfumes</h3>
+            <p>Browse your personal collection.</p>
+        </div>
+    </div>
+
+    <div class="inventory-toolbar">
+
+        <!-- Search -->
+        <div class="search-box">
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search perfume or brand..."
+            >
+        </div>
+
+        <!-- Brand Filter -->
+        <select id="brandFilter">
+            <option value="">All Brands</option>
+            <option value="Dior">Dior</option>
+            <option value="Chanel">Chanel</option>
+            <option value="Yves Saint Laurent">Yves Saint Laurent</option>
+            <option value="Versace">Versace</option>
+        </select>
+
+        <!-- Concentration Filter -->
+        <select id="concentrationFilter">
+            <option value="">All Concentrations</option>
+            <option value="EDP">Eau de Parfum</option>
+            <option value="EDT">Eau de Toilette</option>
+            <option value="Parfum">Parfum</option>
+            <option value="EDC">Eau de Cologne</option>
+        </select>
+
+        <!-- Category Filter -->
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Designer">Designer</option>
+            <option value="Niche">Niche</option>
+            <option value="Middle Eastern">Middle Eastern</option>
+        </select>
+
+        <!-- Sorting -->
+        <select id="sortFilter">
+            <option value="recent">Recently Added</option>
+            <option value="name">Name: A to Z</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="price-low">Price: Low to High</option>
+        </select>
+
+    </div>
+
+</section>
+
+
+    <!-- Perfume Cards -->
+    <div class="perfume-grid" id ="perfumeGrid">
+
+        <!-- Perfume 1 -->
+        <div class="perfume-card"
+        data-name="Sauvage Elixir"
+        data-brand="DIOR"
+        data-size="60ml · Parfum"
+        data-image="{% static 'images/dior.jpeg' %}"
+        data-bottles="2"
+        data-price="RM 620"
+        data-remaining="75%">
+
+            <div class="perfume-image">
+                <img src="{% static 'images/dior.jpeg' %}"
+                     alt="Dior Sauvage Elixir">
+            </div>
+
+            <div class="perfume-info">
+                <p class="perfume-brand">DIOR</p>
+                <h4>Sauvage Elixir</h4>
+                <p class="perfume-size">60ml · Parfum</p>
+
+                <div class="perfume-details">
+                    <span>2 Bottles</span>
+                    <span>75% Remaining</span>
+                </div>
+
+                <p class="perfume-price">RM 620</p>
+            </div>
+
+        </div>
+
+
+        <!-- Perfume 2 -->
+        <div class="perfume-card"
+        data-name="Bleu de Chanel"
+        data-brand="CHANEL"
+        data-size="100ml · EDP"
+        data-image="{% static 'images/chanel.jpeg' %}"
+        data-bottles="1"
+        data-price="RM 580"
+        data-remaining="40%">
+
+            <div class="perfume-image">
+                <img src="{% static 'images/chanel.jpeg' %}"
+                     alt="Bleu de Chanel">
+            </div>
+
+            <div class="perfume-info">
+                <p class="perfume-brand">CHANEL</p>
+                <h4>Bleu de Chanel</h4>
+                <p class="perfume-size">100ml · EDP</p>
+
+                <div class="perfume-details">
+                    <span>1 Bottle</span>
+                    <span>40% Remaining</span>
+                </div>
+
+                <p class="perfume-price">RM 580</p>
+            </div>
+
+        </div>
+
+
+        <!-- Perfume 3 -->
+        <div class="perfume-card"
+        data-name="Y Eau de Parfum"
+        data-brand="YVES SAINT LAURENT"
+        data-size="100ml · EDP"
+        data-image="{% static 'images/ysl.jpeg' %}"
+        data-bottles="1"
+        data-price="RM 450"
+        data-remaining="90%">
+
+            <div class="perfume-image">
+                <img src="{% static 'images/ysl.jpeg' %}"
+                     alt="Yves Saint Laurent Y">
+            </div>
+
+            <div class="perfume-info">
+                <p class="perfume-brand">YVES SAINT LAURENT</p>
+                <h4>Y Eau de Parfum</h4>
+                <p class="perfume-size">100ml · EDP</p>
+
+                <div class="perfume-details">
+                    <span>1 Bottle</span>
+                    <span>90% Remaining</span>
+                </div>
+
+                <p class="perfume-price">RM 450</p>
+            </div>
+
+        </div>
+
+
+        <!-- Perfume 4 -->
+        <div class="perfume-card"
+        data-name="Eros EDP"
+        data-brand="VERSACE"
+        data-size="100ml · EDP"
+        data-image="{% static 'images/versace.jpeg' %}"
+        data-bottles="2"
+        data-price="RM 350"
+        data-remaining="60%">
+
+            <div class="perfume-image">
+                <img src="{% static 'images/versace.jpeg' %}"
+                     alt="Versace Eros">
+            </div>
+
+            <div class="perfume-info">
+                <p class="perfume-brand">VERSACE</p>
+                <h4>Eros EDP</h4>
+                <p class="perfume-size">100ml · EDP</p>
+
+                <div class="perfume-details">
+                    <span>2 Bottles</span>
+                    <span>60% Remaining</span>
+                </div>
+
+                <p class="perfume-price">RM 350</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PERFUME DETAILS PANEL -->
+
+<div class="panel-overlay" id="panelOverlay"></div>
+
+<aside class="details-panel" id="detailsPanel">
+
+    <div class="panel-header">
+
+        <div>
+            <p class="section-label">FRAGRANCE DETAILS</p>
+            <h3>Perfume Information</h3>
+        </div>
+
+        <button class="close-panel" id="closePanel">
+            &times;
+        </button>
+
+    </div>
+
+    <div class="panel-content">
+
+        <div class="panel-image">
+            <img src="" alt="Perfume image" id="panelImage">
+        </div>
+
+        <p class="perfume-brand" id="panelBrand">BRAND</p>
+
+        <h2 id="panelName">Perfume Name</h2>
+
+        <p class="perfume-size" id="panelSize">100ml · EDP</p>
+
+        <div class="panel-information">
+
+            <div>
+                <span>Bottles Owned</span>
+                <strong id="panelBottles">1</strong>
+            </div>
+
+            <div>
+                <span>Purchase Price</span>
+                <strong id="panelPrice">RM 0</strong>
+            </div>
+
+            <div>
+                <span>Remaining</span>
+                <strong id="panelRemaining">100%</strong>
+            </div>
+
+        </div>
+
+        <div class="panel-actions">
+
+            <button class="edit-button" id="editPerfumeButton">Edit Perfume</button>
+
+            <button class="delete-button" id="deletePerfumeButton">Delete Perfume</button>
+
+        </div>
+
+    </div>
+
+</aside>
+
+<!-- ADD PERFUME PANEL -->
+
+<aside class="details-panel" id="addPanel">
+
+    <div class="panel-header">
+
+        <div>
+            <p class="section-label">NEW FRAGRANCE</p>
+            <h3>Add Perfume</h3>
+        </div>
+
+        <button class="close-panel" id="closeAddPanel">
+            &times;
+        </button>
+
+    </div>
+
+    <div class="panel-content">
+
+        <form id="addPerfumeForm">
+
+            <label for="perfumeName">Perfume Name</label>
+            <input type="text" id="perfumeName" required>
+
+            <label for="perfumeBrand">Brand</label>
+            <input type="text" id="perfumeBrand" required>
+
+            <label for="perfumeSize">Bottle Size (ml)</label>
+            <input type="number" id="perfumeSize" min="1" required>
+
+            <label for="perfumeConcentration">Concentration</label>
+            <select id="perfumeConcentration" required>
+                <option value="">Select concentration</option>
+                <option value="EDP">Eau de Parfum</option>
+                <option value="EDT">Eau de Toilette</option>
+                <option value="Parfum">Parfum</option>
+                <option value="EDC">Eau de Cologne</option>
+            </select>
+
+            <label for="purchasePrice">Purchase Price (RM)</label>
+            <input type="number" id="purchasePrice" min="0" step="0.01" required>
+
+            <label for="remainingQuantity">Remaining Quantity (ml)</label>
+            <input type="number" id="remainingQuantity" min="0" required>
+
+            <label for="purchaseDate">Purchase Date</label>
+            <input type="date" id="purchaseDate">
+
+            <label for="perfumeImage">Perfume Image</label>
+
+            <input type="file" id="perfumeImage" accept="image/*">
+
+            <div class="image-preview">
+                <img id="previewImage" src="" alt="Perfume preview">
+            </div>
+            <button type="submit" class="edit-button">
+                Save Perfume
+            </button>
+
+        </form>
+
+    </div>
+
+</aside>
+
+
+{% endblock %}
